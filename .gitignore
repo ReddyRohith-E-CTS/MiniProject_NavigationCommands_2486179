@@ -1,5 +1,5 @@
 target/
-screenshots/
+# screenshots/
 logs/
 reports/
 *.log
